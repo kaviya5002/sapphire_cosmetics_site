@@ -188,7 +188,7 @@ PORT=5000
 
 ---
 
-## 🌱 Seeding Products
+##  Seeding Products
 
 To populate the database with sample products:
 
