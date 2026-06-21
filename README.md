@@ -1,10 +1,10 @@
-# 💎 Sapphire Cosmetics
+# Sapphire Cosmetics
 
 A full-stack e-commerce web application for a premium cosmetics brand. Customers can browse and purchase beauty products, while admins manage the store through a dedicated dashboard.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 sapphirecosmetics/
@@ -15,7 +15,7 @@ sapphirecosmetics/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend (`reactcos`)
 - React 19 + Vite
@@ -32,7 +32,56 @@ sapphirecosmetics/
 
 ---
 
-## ✨ Features
+## Project Screenshots
+
+### Home Page
+
+The landing page provides an engaging shopping experience with featured products, promotional banners, category highlights, and easy navigation for customers.
+<img width="1887" height="863" alt="Screenshot 2026-06-21 130455" src="https://github.com/user-attachments/assets/324caf9e-4545-44b1-82ea-c158e73e6792" />
+
+---
+
+### Product Page
+
+A comprehensive product catalog that allows users to browse cosmetics, view product details, check pricing, and explore available collections.
+
+<img width="1882" height="862" alt="Screenshot 2026-06-21 130510" src="https://github.com/user-attachments/assets/f0ef5867-31b8-451c-b1d8-f033e5d68d1c" />
+
+---
+
+### Purchase Page
+
+A streamlined checkout experience where customers can review selected items, manage quantities, provide delivery information, and complete purchases securely.
+
+<img width="1095" height="867" alt="Screenshot 2026-06-21 130549" src="https://github.com/user-attachments/assets/84aa48b5-d1cb-4722-9a3f-2928f83c922e" />
+
+---
+
+### Admin Dashboard
+
+A centralized dashboard providing administrators with key business insights, sales statistics, order summaries, and platform performance metrics.
+
+<img width="1251" height="862" alt="Screenshot 2026-06-21 130649" src="https://github.com/user-attachments/assets/152e6d88-d2b6-42b3-9107-2bda64596df5" />
+
+---
+
+### User Management
+
+An administrative module for managing customer accounts, monitoring user activity, updating user information, and maintaining platform security.
+
+<img width="1267" height="747" alt="Screenshot 2026-06-21 130706" src="https://github.com/user-attachments/assets/459c0662-c5ee-4167-bf66-d209647f8d2e" />
+
+---
+
+### Product Management
+
+A dedicated management interface that enables administrators to add, update, delete, and organize products while maintaining inventory efficiently.
+
+<img width="1262" height="866" alt="Screenshot 2026-06-21 130718" src="https://github.com/user-attachments/assets/3b746934-ff43-4d34-a3fd-9a5fc91f5beb" />
+
+---
+
+## Features
 
 ### Customer Side
 - JWT-based login & registration
@@ -75,7 +124,7 @@ sapphirecosmetics/
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -92,7 +141,7 @@ sapphirecosmetics/
 
 ---
 
-## 🗄️ Data Models
+## Data Models
 
 **User** — name, email, password (hashed), role (`user` / `admin`), timestamps
 
@@ -102,7 +151,7 @@ sapphirecosmetics/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js
@@ -127,7 +176,7 @@ npm run dev            # runs on http://localhost:5173
 
 ---
 
-## 🔐 Environment Variables
+## Environment Variables
 
 Create a `.env` file inside the `backend/` folder:
 
